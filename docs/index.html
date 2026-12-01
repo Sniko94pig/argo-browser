@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Argo – a fast, private browser for Windows</title>
+  <meta name="description" content="Argo is a free Chromium-based web browser for Windows with a built-in ad blocker, password manager and sync.">
+  <link rel="icon" href="logo.png">
+  <style>
+    :root { --bg: #15161a; --panel: #1f2026; --text: #e8e9ec; --muted: #a0a4ab; --accent: #8ab4f8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(ellipse at top, #2a2540 0%, var(--bg) 60%); color: var(--text);
+      font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; min-height: 100vh; }
+    main { max-width: 880px; margin: 0 auto; padding: 72px 20px 48px; }
+    header { display: flex; align-items: center; gap: 18px; }
+    header img { width: 72px; height: 72px; }
+    h1 { font-size: 48px; margin: 0; letter-spacing: -1px; }
+    h1 span { color: var(--accent); }
+    .tag { color: var(--muted); font-size: 19px; margin: 14px 0 30px; }
+    .btn { display: inline-block; padding: 12px 24px; border-radius: 24px; background: var(--accent); color: #10131a;
+      font-weight: 600; text-decoration: none; margin-right: 10px; }
+    .btn.ghost { background: transparent; color: var(--accent); border: 1px solid #3a3d46; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-top: 48px; }
+    .card { background: var(--panel); border-radius: 14px; padding: 18px 20px; }
+    .card b { display: block; margin-bottom: 4px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.png" alt="Argo logo">
+    <h1>Ar<span>go</span></h1>
+  </header>
+  <p class="tag">A fast, private web browser for Windows, built on Chromium.</p>
+  <a class="btn" href="https://github.com/Sniko94pig/argo-browser/releases/latest">Download for Windows</a>
+  <a class="btn ghost" href="privacy.html">Privacy policy</a>
+
+  <div class="grid">
+    <div class="card"><b>Built-in ad blocker</b><p>Blocks ads and trackers with the same lists as uBlock Origin.</p></div>
+    <div class="card"><b>Password manager</b><p>Saves and fills your logins, encrypted with your Windows account.</p></div>
+    <div class="card"><b>Sync with Google</b><p>Sign in with Google to sync bookmarks, passwords and history between your PCs, end-to-end through your own Google Drive.</p></div>
+    <div class="card"><b>Chrome extensions</b><p>Install extensions straight from the Chrome Web Store.</p></div>
+    <div class="card"><b>Automatic updates</b><p>New versions install themselves – no reinstalling.</p></div>
+    <div class="card"><b>Yours to customize</b><p>Dark and light themes, new-tab backgrounds, shortcuts and more.</p></div>
+  </div>
+
+  <footer>
+    Argo is free. <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> ·
+    <a href="https://github.com/Sniko94pig/argo-browser">Source &amp; releases on GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
